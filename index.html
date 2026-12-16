@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Space Shooter - Enhanced</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="game-shell">
+    <header>
+      <h1>🚀 Space Shooter</h1>
+      <p>Move: <kbd>←</kbd> <kbd>→</kbd> or <kbd>A</kbd> <kbd>D</kbd> · Fire: <kbd>Space</kbd> · Pause: <kbd>P</kbd></p>
+    </header>
+    <div class="hud" aria-live="polite">
+      <span id="score">Score: 0</span>
+      <span id="health">Health: ♥ ♥ ♥</span>
+      <span id="status">Ready to launch</span>
+    </div>
+    <div class="game-frame">
+      <canvas id="game" width="960" height="540" aria-label="Space Shooter play area"></canvas>
+      <div id="overlay" class="overlay">
+        <h2 id="overlayTitle">Ready, pilot?</h2>
+        <p id="overlayText">Shoot enemy ships, dodge collisions and protect your three hearts!</p>
+        <button id="startButton" type="button">Start Game</button>
+      </div>
+    </div>
+    <div class="toolbar">
+      <button id="pauseButton" type="button" disabled>Pause</button>
+      <button id="restartButton" type="button">Restart</button>
+      <button id="muteButton" type="button" aria-pressed="false">🔊 Sound On</button>
+    </div>
+    <p class="footer-note">Destroy enemies for 10 points. Difficulty rises over time. All progress resets on refresh.</p>
+  </main>
+</body>
+</html>

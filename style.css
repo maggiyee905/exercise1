@@ -1,0 +1,25 @@
+:root { color-scheme: dark; font-family: system-ui, -apple-system, Segoe UI, sans-serif; background: #080e21; color: #f4f7ff; }
+* { box-sizing: border-box; }
+body { margin: 0; min-height: 100vh; display: grid; place-items: center; padding: 14px; }
+.game-shell { width: min(100%, 1020px); }
+header { text-align: center; margin-bottom: 12px; }
+h1 { margin: 0 0 6px; font-size: clamp(1.5rem, 3vw, 2.2rem); letter-spacing: .04em; }
+header p, .footer-note { margin: 5px 0; color: #bac9e9; font-size: .95rem; }
+kbd { display: inline-block; border: 1px solid #60719c; border-radius: 5px; padding: 1px 7px; background: #1b2946; color: white; }
+.hud { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px 15px; padding: 10px 14px; background: #15213d; border: 1px solid #34496f; border-radius: 10px 10px 0 0; font-weight: 700; }
+#health { color: #ff819c; }
+.game-frame { position: relative; overflow: hidden; border: 1px solid #34496f; border-top: 0; border-radius: 0 0 10px 10px; background: #030817; }
+canvas { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; }
+.overlay { position: absolute; inset: 0; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; gap: 12px; padding: 15px; background: rgba(3, 8, 23, .82); }
+.overlay.hidden { display: none; }
+.overlay h2 { font-size: clamp(1.4rem, 3vw, 2.3rem); margin: 0; }
+.overlay p { max-width: 390px; line-height: 1.5; color: #c7d5f1; margin: 0; }
+button { cursor: pointer; border: 1px solid #5b7d9d; border-radius: 9px; background: #223b60; color: #f4f7ff; font: inherit; font-weight: 750; padding: 10px 18px; }
+button:hover:not(:disabled) { background: #36557e; }
+button:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+button:disabled { opacity: .45; cursor: not-allowed; }
+#startButton { background: #4be1d0; color: #061524; border: 0; padding: 12px 28px; }
+#startButton:hover { background: #8cf9e9; }
+.toolbar { display: flex; justify-content: center; flex-wrap: wrap; gap: 10px; margin-top: 12px; }
+.footer-note { text-align: center; margin-top: 12px; }
+@media (max-width: 520px) { body { padding: 8px; } .hud { font-size: .8rem; } header p { line-height: 1.8; } .overlay { gap: 7px; } .overlay p { font-size: .8rem; } button { padding: 9px 12px; } }
